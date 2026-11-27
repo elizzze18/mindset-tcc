@@ -1,0 +1,19 @@
+ATUALIZACAO DO CATALOGO OFICIAL DO MINDSET
+
+O catalogo ativo continua com 24 referencias: 18 iniciais e 6 complementares, 6 iniciais e 2 complementares por area.
+
+Revisoes feitas:
+- Conferidas as respostas do ENEM 2023 nos gabaritos oficiais do INEP para os cadernos usados.
+- A selecao de Matematica mantem uma distribuicao entre estatistica, probabilidade, grandezas/volume, porcentagem/proporcionalidade, expressao algebrica e area.
+- Linguagens continua com itens de interpretacao, tecnologias e circulacao de informacao, argumentacao, patrimonio linguistico, relacao entre textos e literatura.
+- As complementares de Ciencias da Natureza foram trocadas para melhorar a relacao com os itens iniciais: questao 98 (fotossintese) acompanha a 91 (biologia/plantas); questao 101 (ciclo ovariano e hormonas) acompanha a 107 (reproducao/fecundacao).
+- As referencias antigas OF-NAT-092, OF-NAT-094, OF-MAT-141 e OF-MAT-154 ficam inativas, nao sao oferecidas em novos diagnosticos e sao preservadas se houver historico anterior.
+- O navegador consulta apenas linhas active=true. Os gabaritos ficam em tabela separada, sem permissao de leitura direta para anon/authenticated.
+
+IMPORTANTE:
+- O Mindset guarda referencias aos itens oficiais (ano, dia, caderno, numero, tema e links); nao armazena o enunciado integral das provas. Durante o diagnostico, o estudante abre o PDF oficial do INEP e volta para registrar a alternativa.
+- O catalogo ativo usa ENEM 2023 regular: 1o dia, Caderno 1 Azul (Linguagens) e 2o dia, Caderno 7 Azul (Matematica e Ciencias da Natureza).
+- Para atualizar um projeto Supabase que ja tem a versao anterior, rode apenas esta versao atualizada de supabase-questoes-oficiais.sql no SQL Editor. Ela adiciona a coluna active se necessario e arquiva itens substituidos, preservando tentativas anteriores.
+- Fonte oficial: https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos/2023
+
+- O CSV de catalogo nao expoe as alternativas corretas; os gabaritos ficam apenas na tabela SQL protegida para uso pelas funcoes de correcao.

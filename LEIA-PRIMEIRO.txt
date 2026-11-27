@@ -1,0 +1,12 @@
+MINDSET — LEIA PRIMEIRO
+
+1. Abra a pasta Mindset no VS Code (a que contém package.json).
+2. Execute npm install.
+3. Copie .env.example para .env e preencha URL + chave pública do Supabase.
+4. No Supabase, execute supabase-mindset.sql se ainda não tiver a tabela autoral de fallback.
+5. Execute supabase-questoes-oficiais.sql numa query separada.
+6. No VS Code: npm run dev.
+
+Com Supabase conectado, o diagnóstico usa referências oficiais: abra o PDF do INEP e selecione A-E no Mindset. Sem Supabase, o diagnóstico usa questões autorais de demonstração. O texto integral oficial não está copiado no site.
+
+Consulte ATUALIZACAO-CATALOGO.txt para ver as mudancas do catalogo oficial e como atualizar um Supabase ja configurado.

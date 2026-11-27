@@ -1,0 +1,569 @@
+{
+  "project": "Mindset",
+  "version": "3.0",
+  "language": "pt-BR",
+  "notes": [
+    "18 questões iniciais, seis por área, e até seis complementares.",
+    "Nível básico a intermediário do Ensino Médio: evita itens excessivamente elementares, mas não reproduz a dificuldade de um simulado completo do ENEM.",
+    "Todas as questões deste banco são autorais do Mindset, não são itens oficiais do ENEM.",
+    "As referências oficiais do ENEM continuam separadas no catálogo Questões ENEM."
+  ],
+  "official_references": [
+    {
+      "name": "Matriz de Referência do Enem — INEP",
+      "url": "https://www.gov.br/inep/pt-br/centrais-de-conteudo/acervo-linha-editorial/publicacoes-institucionais/avaliacoes-e-exames-da-educacao-basica/matrizes-de-referencia-enem/"
+    },
+    {
+      "name": "Provas e Gabaritos do Enem — INEP",
+      "url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    }
+  ],
+  "initial_questions": [
+    {
+      "id": "MAT-01",
+      "role": "inicial",
+      "area": "Matemática",
+      "topic": "Porcentagem em situação de compra",
+      "scope": "pre_requisito_3ano",
+      "skill": "Calcular desconto percentual e determinar o preço final.",
+      "difficulty": "basica_intermediaria",
+      "question": "Um tênis custa R$ 240,00 e está com desconto de 15%. Qual será o preço pago pelo cliente?",
+      "options": [
+        "R$ 196,00",
+        "R$ 204,00",
+        "R$ 216,00",
+        "R$ 225,00"
+      ],
+      "correct_index": 1,
+      "explanation": "15% de 240 = 36. Então, 240 − 36 = R$ 204,00.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "MAT-02",
+      "role": "inicial",
+      "area": "Matemática",
+      "topic": "Razão e proporcionalidade",
+      "scope": "pre_requisito_3ano",
+      "skill": "Aplicar proporcionalidade direta em uma situação cotidiana.",
+      "difficulty": "basica_intermediaria",
+      "question": "Uma receita para 4 pessoas utiliza 300 g de farinha. Mantendo a mesma proporção, quantos gramas serão necessários para preparar a receita para 8 pessoas?",
+      "options": [
+        "450 g",
+        "500 g",
+        "600 g",
+        "750 g"
+      ],
+      "correct_index": 2,
+      "explanation": "O número de pessoas dobrou. A quantidade de farinha também dobra: 300 × 2 = 600 g.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "MAT-03",
+      "role": "inicial",
+      "area": "Matemática",
+      "topic": "Equação do 1º grau",
+      "scope": "pre_requisito_3ano",
+      "skill": "Resolver uma equação simples construída a partir de uma situação.",
+      "difficulty": "basica_intermediaria",
+      "question": "Um aplicativo cobra R$ 12,00 de taxa fixa mais R$ 4,00 por viagem. Em um dia, uma pessoa gastou R$ 52,00. Quantas viagens realizou?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correct_index": 2,
+      "explanation": "12 + 4x = 52. Logo, 4x = 40 e x = 10 viagens.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "MAT-04",
+      "role": "inicial",
+      "area": "Matemática",
+      "topic": "Função afim",
+      "scope": "ponte_pre_requisito_3ano",
+      "skill": "Calcular o valor de uma função afim e interpretar sua regra.",
+      "difficulty": "basica_intermediaria",
+      "question": "O custo de uma entrega é representado por C(x) = 2x + 6, em que x é a distância em quilômetros. Qual é o custo para uma entrega de 5 km?",
+      "options": [
+        "R$ 10,00",
+        "R$ 12,00",
+        "R$ 16,00",
+        "R$ 20,00"
+      ],
+      "correct_index": 2,
+      "explanation": "C(5) = 2 × 5 + 6 = R$ 16,00.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "MAT-05",
+      "role": "inicial",
+      "area": "Matemática",
+      "topic": "Estatística e média aritmética",
+      "scope": "conteudo_enem",
+      "skill": "Calcular e interpretar a média de dados apresentados em contexto.",
+      "difficulty": "basica_intermediaria",
+      "question": "O consumo de energia de uma residência foi de 180, 210, 190 e 220 kWh em quatro meses. Qual foi o consumo médio mensal nesse período?",
+      "options": [
+        "190 kWh",
+        "195 kWh",
+        "200 kWh",
+        "205 kWh"
+      ],
+      "correct_index": 2,
+      "explanation": "(180 + 210 + 190 + 220) ÷ 4 = 800 ÷ 4 = 200 kWh.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "MAT-06",
+      "role": "inicial",
+      "area": "Matemática",
+      "topic": "Escala e conversão de unidades",
+      "scope": "conteudo_enem",
+      "skill": "Interpretar uma escala numérica e converter centímetros em quilômetros.",
+      "difficulty": "basica_intermediaria",
+      "question": "Em um mapa, a escala é 1:100 000. Isso significa que 1 cm no mapa representa 100 000 cm na realidade. Uma estrada mede 3 cm no mapa. Qual é sua distância real?",
+      "options": [
+        "300 m",
+        "1 km",
+        "3 km",
+        "30 km"
+      ],
+      "correct_index": 2,
+      "explanation": "100 000 cm correspondem a 1 km. Portanto, 3 cm representam 3 km.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "LIN-01",
+      "role": "inicial",
+      "area": "Linguagens",
+      "topic": "Inferência em texto informativo",
+      "scope": "pre_requisito_3ano",
+      "skill": "Inferir uma conclusão relacionando diferentes informações de um texto.",
+      "difficulty": "basica_intermediaria",
+      "question": "Uma reportagem informa que, após a instalação de pontos de coleta seletiva e a realização de campanhas nas escolas, aumentou a quantidade de materiais reciclados no bairro. Qual conclusão é mais coerente com o texto?",
+      "options": [
+        "A coleta seletiva depende apenas da instalação de lixeiras.",
+        "A combinação de estrutura e orientação pode favorecer a participação da população.",
+        "As campanhas reduziram a quantidade de materiais recicláveis.",
+        "A reciclagem ocorre somente em escolas."
+      ],
+      "correct_index": 1,
+      "explanation": "O texto relaciona a melhoria da estrutura e a orientação ao aumento da reciclagem; não atribui o resultado a apenas um fator.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "LIN-02",
+      "role": "inicial",
+      "area": "Linguagens",
+      "topic": "Tese e argumento",
+      "scope": "conteudo_enem",
+      "skill": "Identificar a ideia defendida e o argumento que a sustenta.",
+      "difficulty": "basica_intermediaria",
+      "question": "Leia: “Ampliar o transporte público não beneficia apenas quem utiliza ônibus. Quando mais pessoas deixam o carro em casa, o trânsito pode diminuir e a emissão de poluentes também.” Qual é a ideia central defendida?",
+      "options": [
+        "O transporte público deve ser usado apenas em viagens curtas.",
+        "A ampliação do transporte público pode trazer benefícios coletivos.",
+        "O trânsito depende exclusivamente dos ônibus.",
+        "A emissão de poluentes não está relacionada ao transporte."
+      ],
+      "correct_index": 1,
+      "explanation": "A tese é que ampliar o transporte público pode beneficiar a coletividade, inclusive pela redução do trânsito e da poluição.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "LIN-03",
+      "role": "inicial",
+      "area": "Linguagens",
+      "topic": "Finalidade e público-alvo",
+      "scope": "conteudo_enem",
+      "skill": "Reconhecer a finalidade de uma campanha considerando sua linguagem e público.",
+      "difficulty": "basica_intermediaria",
+      "question": "Uma campanha destinada a jovens apresenta a frase: “Antes de compartilhar, confira. Informação responsável também protege.” Qual é a principal finalidade da mensagem?",
+      "options": [
+        "Divulgar uma marca de celular.",
+        "Incentivar a verificação de informações antes do compartilhamento.",
+        "Ensinar a produzir vídeos para redes sociais.",
+        "Impedir o acesso dos jovens à internet."
+      ],
+      "correct_index": 1,
+      "explanation": "A campanha busca estimular a checagem de informações antes de compartilhá-las.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "LIN-04",
+      "role": "inicial",
+      "area": "Linguagens",
+      "topic": "Conectivos e relações de sentido",
+      "scope": "conteudo_enem",
+      "skill": "Identificar a relação de oposição ou concessão estabelecida por um conectivo.",
+      "difficulty": "basica_intermediaria",
+      "question": "Leia: “Embora a cidade tenha ampliado as ciclovias, muitos moradores ainda utilizam o carro para trajetos curtos.” Nesse contexto, a palavra “embora” introduz uma ideia de:",
+      "options": [
+        "causa",
+        "conclusão",
+        "concessão",
+        "comparação"
+      ],
+      "correct_index": 2,
+      "explanation": "“Embora” introduz uma concessão: há uma informação que poderia sugerir outro resultado, mas ele não ocorre necessariamente.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "LIN-05",
+      "role": "inicial",
+      "area": "Linguagens",
+      "topic": "Variação linguística e contexto",
+      "scope": "conteudo_enem",
+      "skill": "Reconhecer a adequação de variedades linguísticas a diferentes contextos.",
+      "difficulty": "basica_intermediaria",
+      "question": "Em uma conversa entre amigos, uma pessoa utiliza expressões regionais. Em um requerimento formal, adapta a linguagem à situação. Essa mudança demonstra que:",
+      "options": [
+        "existe uma única forma correta de falar em todos os contextos.",
+        "a língua varia e os falantes podem adequar a linguagem à situação comunicativa.",
+        "as expressões regionais impedem a comunicação.",
+        "a linguagem formal deve ser usada em qualquer conversa."
+      ],
+      "correct_index": 1,
+      "explanation": "Os falantes adequam suas escolhas linguísticas ao interlocutor, ao objetivo e ao contexto, sem que isso elimine a variação.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "LIN-06",
+      "role": "inicial",
+      "area": "Linguagens",
+      "topic": "Linguagem figurada e efeito de sentido",
+      "scope": "conteudo_enem",
+      "skill": "Interpretar o efeito de sentido de uma metáfora em um texto.",
+      "difficulty": "basica_intermediaria",
+      "question": "Em um artigo sobre mudanças sociais, o autor afirma: “A leitura é uma ponte para novas formas de compreender o mundo.” A expressão “ponte” foi utilizada para:",
+      "options": [
+        "indicar uma construção física sobre um rio.",
+        "sugerir que a leitura conecta o leitor a novos conhecimentos e perspectivas.",
+        "afirmar que todo livro apresenta mapas.",
+        "mostrar que a leitura substitui a experiência cotidiana."
+      ],
+      "correct_index": 1,
+      "explanation": "A metáfora associa a leitura a uma ponte para indicar conexão com conhecimentos e perspectivas diferentes.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "NAT-01",
+      "role": "inicial",
+      "area": "Ciências da Natureza",
+      "topic": "Ecologia e fluxo de energia",
+      "scope": "pre_requisito_3ano",
+      "skill": "Interpretar o fluxo de energia entre níveis de uma cadeia alimentar.",
+      "difficulty": "basica_intermediaria",
+      "question": "Em uma cadeia alimentar formada por capim → gafanhoto → sapo → cobra, a energia disponível tende a diminuir nos níveis seguintes. Qual explicação justifica esse processo?",
+      "options": [
+        "A energia é criada pelos consumidores.",
+        "Parte da energia é utilizada no metabolismo e dissipada na forma de calor.",
+        "Os produtores não armazenam energia.",
+        "A matéria desaparece a cada transferência."
+      ],
+      "correct_index": 1,
+      "explanation": "Os organismos utilizam parte da energia nas atividades vitais; uma parcela é dissipada como calor, reduzindo a energia transferida.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "NAT-02",
+      "role": "inicial",
+      "area": "Ciências da Natureza",
+      "topic": "Genética mendeliana",
+      "scope": "pre_requisito_3ano",
+      "skill": "Interpretar um cruzamento simples entre alelos dominantes e recessivos.",
+      "difficulty": "basica_intermediaria",
+      "question": "Em uma espécie, B representa um alelo dominante e b um alelo recessivo. No cruzamento Bb × bb, qual é a probabilidade de um descendente apresentar o genótipo bb?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "correct_index": 2,
+      "explanation": "O cruzamento produz descendentes Bb e bb em proporções iguais. A probabilidade de bb é 50%.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "NAT-03",
+      "role": "inicial",
+      "area": "Ciências da Natureza",
+      "topic": "Concentração comum de soluções",
+      "scope": "pre_requisito_3ano",
+      "skill": "Calcular concentração comum com conversão de mililitros para litros.",
+      "difficulty": "basica_intermediaria",
+      "question": "Um laboratório dissolveu 10 g de soluto e completou o volume da solução para 500 mL. Qual é a concentração comum dessa solução, em g/L?",
+      "options": [
+        "5 g/L",
+        "10 g/L",
+        "20 g/L",
+        "50 g/L"
+      ],
+      "correct_index": 2,
+      "explanation": "500 mL = 0,5 L. A concentração é 10 ÷ 0,5 = 20 g/L.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "NAT-04",
+      "role": "inicial",
+      "area": "Ciências da Natureza",
+      "topic": "pH e caráter ácido ou básico",
+      "scope": "conteudo_enem",
+      "skill": "Interpretar a escala de pH para classificar soluções.",
+      "difficulty": "basica_intermediaria",
+      "question": "Duas soluções apresentam pH 3 e pH 9, respectivamente. Considerando a escala usual de pH, como elas são classificadas?",
+      "options": [
+        "A primeira é básica e a segunda é ácida.",
+        "As duas são neutras.",
+        "A primeira é ácida e a segunda é básica.",
+        "As duas são ácidas."
+      ],
+      "correct_index": 2,
+      "explanation": "Valores de pH menores que 7 indicam caráter ácido; valores maiores que 7 indicam caráter básico.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "NAT-05",
+      "role": "inicial",
+      "area": "Ciências da Natureza",
+      "topic": "Eletricidade e Lei de Ohm",
+      "scope": "ponte_pre_requisito_3ano",
+      "skill": "Relacionar tensão, resistência e corrente elétrica pela Lei de Ohm.",
+      "difficulty": "basica_intermediaria",
+      "question": "Um resistor de 6 Ω é ligado a uma fonte de 12 V. Considerando comportamento ôhmico, qual corrente elétrica atravessa o resistor?",
+      "options": [
+        "0,5 A",
+        "2 A",
+        "6 A",
+        "18 A"
+      ],
+      "correct_index": 1,
+      "explanation": "Pela Lei de Ohm, I = V/R = 12/6 = 2 A.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "NAT-06",
+      "role": "inicial",
+      "area": "Ciências da Natureza",
+      "topic": "Energia elétrica e consumo",
+      "scope": "conteudo_enem",
+      "skill": "Calcular consumo de energia a partir da potência e do tempo de uso.",
+      "difficulty": "basica_intermediaria",
+      "question": "Um aparelho de potência 1,2 kW permanece ligado durante 3 horas. Qual é a energia consumida nesse período?",
+      "options": [
+        "0,4 kWh",
+        "1,2 kWh",
+        "3,6 kWh",
+        "4,2 kWh"
+      ],
+      "correct_index": 2,
+      "explanation": "Energia = potência × tempo: 1,2 kW × 3 h = 3,6 kWh.",
+      "trigger_ids": [],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    }
+  ],
+  "complementary_questions": [
+    {
+      "id": "MAT-19",
+      "role": "complementar",
+      "area": "Matemática",
+      "topic": "Porcentagem e preço original",
+      "scope": "pre_requisito_3ano",
+      "skill": "Investigar compreensão de desconto percentual e operação inversa.",
+      "difficulty": "intermediaria",
+      "question": "Após receber 20% de desconto, um produto passou a custar R$ 160,00. Qual era o preço antes do desconto?",
+      "options": [
+        "R$ 180,00",
+        "R$ 192,00",
+        "R$ 200,00",
+        "R$ 220,00"
+      ],
+      "correct_index": 2,
+      "explanation": "Após o desconto, o preço corresponde a 80% do original. 160 ÷ 0,8 = R$ 200,00.",
+      "trigger_ids": [
+        "MAT-01"
+      ],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "MAT-20",
+      "role": "complementar",
+      "area": "Matemática",
+      "topic": "Equação e função em contexto",
+      "scope": "pre_requisito_3ano",
+      "skill": "Investigar a montagem e resolução de uma equação a partir de uma função.",
+      "difficulty": "intermediaria",
+      "question": "Um plano de internet cobra R$ 15,00 fixos mais R$ 3,00 por pacote extra utilizado. Se a conta foi de R$ 42,00, quantos pacotes extras foram utilizados?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correct_index": 2,
+      "explanation": "15 + 3x = 42; 3x = 27; x = 9.",
+      "trigger_ids": [
+        "MAT-03",
+        "MAT-04"
+      ],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "LIN-19",
+      "role": "complementar",
+      "area": "Linguagens",
+      "topic": "Inferência e relação entre informações",
+      "scope": "pre_requisito_3ano",
+      "skill": "Verificar se o estudante sustenta uma inferência com pistas textuais.",
+      "difficulty": "intermediaria",
+      "question": "Uma notícia informa que uma praça recebeu iluminação, bancos e atividades culturais. Nos meses seguintes, aumentou a presença de moradores no local. Qual conclusão é mais consistente?",
+      "options": [
+        "A iluminação, os equipamentos e as atividades podem ter contribuído para ampliar o uso da praça.",
+        "A praça passou a ser utilizada apenas durante a noite.",
+        "As atividades culturais impediram a circulação de moradores.",
+        "O aumento ocorreu porque os bancos foram retirados."
+      ],
+      "correct_index": 0,
+      "explanation": "A conclusão reúne as melhorias citadas e o aumento do uso, sem afirmar uma causa única comprovada.",
+      "trigger_ids": [
+        "LIN-01",
+        "LIN-03"
+      ],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "LIN-20",
+      "role": "complementar",
+      "area": "Linguagens",
+      "topic": "Tese, argumento e conclusão",
+      "scope": "conteudo_enem",
+      "skill": "Verificar identificação de tese em texto argumentativo breve.",
+      "difficulty": "intermediaria",
+      "question": "Leia: “A escola deve ampliar os projetos de leitura. Além de desenvolver o vocabulário, a leitura permite comparar pontos de vista e formar opiniões.” Qual alternativa apresenta a tese e um argumento do texto?",
+      "options": [
+        "Tese: projetos de leitura devem ser ampliados; argumento: eles ajudam a desenvolver o vocabulário e a comparar ideias.",
+        "Tese: vocabulário não é importante; argumento: ler consome tempo.",
+        "Tese: a leitura deve ser opcional; argumento: opiniões são sempre iguais.",
+        "Tese: a escola deve retirar livros; argumento: comparar ideias prejudica a aprendizagem."
+      ],
+      "correct_index": 0,
+      "explanation": "A tese é a defesa da ampliação dos projetos; os benefícios apresentados funcionam como argumentos.",
+      "trigger_ids": [
+        "LIN-02",
+        "LIN-04"
+      ],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "NAT-19",
+      "role": "complementar",
+      "area": "Ciências da Natureza",
+      "topic": "Genética e probabilidade",
+      "scope": "pre_requisito_3ano",
+      "skill": "Investigar a leitura de cruzamentos e a probabilidade de genótipos.",
+      "difficulty": "intermediaria",
+      "question": "Em uma espécie, o alelo A é dominante sobre a. No cruzamento Aa × Aa, qual é a probabilidade de um descendente apresentar o genótipo aa?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "75%"
+      ],
+      "correct_index": 1,
+      "explanation": "O cruzamento gera AA, Aa, Aa e aa. Um dos quatro resultados é aa: 25%.",
+      "trigger_ids": [
+        "NAT-02"
+      ],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    },
+    {
+      "id": "NAT-20",
+      "role": "complementar",
+      "area": "Ciências da Natureza",
+      "topic": "Eletricidade e potência",
+      "scope": "pre_requisito_3ano",
+      "skill": "Investigar a relação entre potência, tensão e corrente elétrica.",
+      "difficulty": "intermediaria",
+      "question": "Um equipamento funciona sob tensão de 12 V e apresenta potência de 24 W. Qual corrente elétrica ele utiliza?",
+      "options": [
+        "0,5 A",
+        "1 A",
+        "2 A",
+        "12 A"
+      ],
+      "correct_index": 2,
+      "explanation": "P = V × I. Logo, I = 24/12 = 2 A.",
+      "trigger_ids": [
+        "NAT-05",
+        "NAT-06"
+      ],
+      "source_type": "autoral_mindset",
+      "source_note": "Questão autoral do Mindset, elaborada para diagnóstico de conhecimentos essenciais do Ensino Médio; não é item oficial do ENEM.",
+      "reference_alignment": "Questão autoral inspirada no tipo de habilidade contextualizada trabalhada no ENEM, com dificuldade básica a intermediária e foco em pré-requisitos para o 3º ano."
+    }
+  ]
+}
