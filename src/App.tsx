@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState, type ReactNode, type ChangeEvent } from '
 import {
   ArrowRight, BarChart3, BookOpen, Brain, CheckCircle2, ChevronRight,
   CircleHelp, GraduationCap, Home, Map as MapIcon, Menu, Play, RefreshCw,
-  Sparkles, Target, UserRound, X, Zap, Database, CircleAlert, ExternalLink, FileText,
+  Sparkles, Target, UserRound, X, Zap, CircleAlert, ExternalLink, FileText,
 } from 'lucide-react'
 import questionBank from './data/questoes-mindset.json'
 import officialBank from './data/questoes-oficiais.json'
@@ -592,7 +592,33 @@ function ProgressPage({ history, summary, go }: { history: HistoryItem[]; summar
 }
 
 function ProfilePage({ sessionId, mode }: { sessionId: string; mode: DatabaseMode }) {
-  return <div className="page-wrap narrow"><div className="page-title"><span className="section-kicker">Meu perfil</span><h1>Sua sessão de estudos.</h1><p>Esta versão de demonstração identifica a sessão por um código aleatório do navegador, sem cadastro de nome ou e-mail.</p></div><div className="profile-card"><div className="avatar">M</div><div><h2>Estudante Mindset</h2><p>Preparação para o ENEM · sessão local</p></div></div><div className="info-card"><Database className="card-icon"/><div><h2>Estado do banco</h2><p>{mode === 'supabase' ? 'As questões estão sendo carregadas do Supabase.' : mode === 'warning' ? 'Ocorreu um erro de conexão; confira o banner de status e a configuração.' : 'O site está em modo local até o Supabase ser configurado.'}</p><p className="session-code">Código da sessão: {sessionId.slice(0, 8)}…</p></div></div><p className="helper-note">Este MVP não implementa cadastro de contas. O histórico no Supabase utiliza um identificador aleatório armazenado no navegador; para uso público, recomenda-se autenticação e políticas de acesso vinculadas à conta do estudante.</p></div>
+return (
+  <div className="page-wrap narrow">
+    <div className="page-title">
+      <span className="section-kicker">Meu perfil</span>
+      <h1>Sua sessão de estudos.</h1>
+      <p>
+        Esta versão de demonstração identifica a sessão por um código
+        aleatório do navegador, sem cadastro de nome ou e-mail.
+      </p>
+    </div>
+
+    <div className="profile-card">
+      <div className="avatar">M</div>
+      <div>
+        <h2>Estudante Mindset</h2>
+        <p>Preparação para o ENEM · sessão local</p>
+      </div>
+    </div>
+
+    <p className="helper-note">
+      Este MVP não implementa cadastro de contas. O histórico no Supabase
+      utiliza um identificador aleatório armazenado no navegador; para uso
+      público, recomenda-se autenticação e políticas de acesso vinculadas
+      à conta do estudante.
+    </p>
+  </div>
+);
 }
 
 function MiniBar({ label, value, empty }: { label: string; value: number; empty?: boolean }) { return <div className="mini-bar"><div><span>{label}</span><strong>{empty ? '—' : `${value}%`}</strong></div><div className="bar"><div style={{ width: `${empty ? 0 : value}%` }} /></div></div> }
